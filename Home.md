@@ -21,15 +21,15 @@ _(italicised lines have been completed)_
 * _Flexible interface that can cope with varying window sizes_
 
 ### S
-*** Animations to liven up the action**
-*** Cookies to store high score locally**
-* _Computer choice should not be entirely random, but simulate human behaviour_
-*** Pleasant-to-use interface**
-*** Choice to use keyboard to input options**
+* _Animations to liven up the action_
+* **Cookies to store high score locally**
+* **Computer choice should not be entirely random, but simulate human behaviour**
+* **Pleasant-to-use interface**
+* **Choice to use keyboard to input options**
 
 ### Co
-*** Option for multiplayer - using separate halves of the keyboard? (edit: this might need some major re-tooling)**
-*** Human behaviour could be further simulated by e.g. dramatically reducing the probability of three consecutive same choices (both ways?! Could the computer track YOU??)**
+* **Option for multiplayer - using separate halves of the keyboard? (edit: this might need some major re-tooling)**
+* **Human behaviour could be further simulated by e.g. dramatically reducing the probability of three consecutive same choices (both ways?! Could the computer track YOU??)**
 
 ### W
 * Ability to customise play space
