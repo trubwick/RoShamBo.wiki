@@ -17,7 +17,7 @@ _(italicised lines have been completed)_
 * _Systems determines winner and highlights to player by increasing score_
 * _Player's ability to change their choice should be denied_
 * _Reset functionality to re-start the game_
-*** Pictorial representations of choices**
+* _Pictorial representations of choices_
 * _Flexible interface that can cope with varying window sizes_
 
 ### S
@@ -35,4 +35,8 @@ _(italicised lines have been completed)_
 * Ability to customise play space
 * Audio
 * Localisation (though text is kept to a minimum and I'm British and calling it RoShamBo, so I'm already a traitor)
+* 3D graphics
+* Online multiplayer co-op
+* Microtransactions
+* Universal data collection to train an AI to understand and predict human behaviour that may ultimately rival IBM Watson
 
